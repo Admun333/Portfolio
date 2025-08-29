@@ -1,0 +1,61 @@
+ h1 {
+            font-size: 2.5rem;
+            margin-bottom:o;
+            background-color: aqua;
+        }
+body {
+            background-image: src= "lFB_IMG_1683063552240_1.jpg";
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            margin: 150px;
+            padding: 70PX;
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+}
+nav {
+            padding: 1em; 
+            background-color: brown;
+            position: fixed; 
+            left: 7px; 
+            top: 107px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+        
+nav a {
+            color: white;
+            text-decoration: none;
+            padding: 1em;
+            display: block;
+            transition: color 0.3s;
+}
+        
+nav a:hover {
+            color: rgba(125, 125, 131, 1);
+            background-color: rgba(0,0,0,0.1);
+}
+        
+section {
+            margin: 150px 20px 20px 150px;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+        
+footer {
+            background: black; 
+            color: antiquewhite; 
+            font-size: 12pt;
+            text-align: center;
+            padding: 15px;
+            position: bottom;
+            width: 100%;
+}
+        
+.content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+}
